@@ -1,0 +1,13 @@
+NOVARYNEK 1.2.1 — instrukcja GitHub
+
+1. Rozpakuj ZIP.
+2. Utwórz repozytorium na GitHub.
+3. W Code -> Upload files przeciągnij ZAWARTOŚĆ rozpakowanego folderu, w tym cały folder src, pliki Gradle i folder .github. Nie przesyłaj ZIP-a.
+4. Po zapisie upewnij się, że można otworzyć src/main/resources/fabric.mod.json oraz src/main/java/pl/novarynek/NovaRynekClient.java na GitHubie.
+5. Jeśli .github/workflows/main.yml nie został przesłany, utwórz ten plik na GitHubie i skopiuj do niego treść z rozpakowanego projektu.
+6. Actions -> Build NovaRynek -> najnowszy run. Wszystkie kroki muszą być zielone.
+7. Pobierz Artifacts -> NovaRynek, rozpakuj pobrany ZIP.
+8. Wyłącznie wewnętrzny NovaRynek-1.2.1.jar umieść w mods; usuń stare wersje.
+9. Uruchom Fabric 1.21.4 z Fabric API. Test: H i /novarynekinfo.
+
+To jest projekt źródłowy, nie skompilowany mod. Kod 1.2.1 bez zmian; workflow sprawdza obecność źródeł i zawartość JAR. Pełna kompilacja i test w grze nie zostały wykonane tutaj.

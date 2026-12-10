@@ -1,0 +1,300 @@
+{
+  "offers": [
+    {
+      "seller": "Demo_01",
+      "price": 6500,
+      "stack": {
+        "id": "minecraft:ender_pearl",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_02",
+      "price": 8500,
+      "stack": {
+        "id": "minecraft:iron_ingot",
+        "count": 32
+      }
+    },
+    {
+      "seller": "Demo_03",
+      "price": 220000,
+      "stack": {
+        "id": "minecraft:diamond_pickaxe",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Kilof demonstracyjny\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_04",
+      "price": 90000,
+      "stack": {
+        "id": "minecraft:end_rod",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Klucz eventowy DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_05",
+      "price": 2100,
+      "stack": {
+        "id": "minecraft:bone_meal",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_06",
+      "price": 59000,
+      "stack": {
+        "id": "minecraft:purple_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_07",
+      "price": 62000,
+      "stack": {
+        "id": "minecraft:purple_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_08",
+      "price": 8000,
+      "stack": {
+        "id": "minecraft:name_tag",
+        "count": 2
+      }
+    },
+    {
+      "seller": "Demo_09",
+      "price": 140000,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Regeneracja DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_10",
+      "price": 120000,
+      "stack": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Księga Wampiryzmu DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_11",
+      "price": 84000,
+      "stack": {
+        "id": "minecraft:purple_glazed_terracotta",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Eventówka (stałe) DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_12",
+      "price": 61000,
+      "stack": {
+        "id": "minecraft:purple_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_13",
+      "price": 64000,
+      "stack": {
+        "id": "minecraft:emerald",
+        "count": 64
+      }
+    },
+    {
+      "seller": "Demo_14",
+      "price": 71000,
+      "stack": {
+        "id": "minecraft:purple_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_15",
+      "price": 15000,
+      "stack": {
+        "id": "minecraft:cooked_chicken",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_16",
+      "price": 12000,
+      "stack": {
+        "id": "minecraft:comparator",
+        "count": 32
+      }
+    },
+    {
+      "seller": "Demo_17",
+      "price": 20000,
+      "stack": {
+        "id": "minecraft:white_shulker_box",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_18",
+      "price": 1000,
+      "stack": {
+        "id": "minecraft:water_bucket",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_19",
+      "price": 1000000,
+      "stack": {
+        "id": "minecraft:paper",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Czek DEMO – 1 000 000$\", \"color\": \"gold\", \"italic\": false}",
+          "minecraft:lore": [
+            "{\"text\": \"Wyłącznie lokalny rekwizyt; nie ma wartości.\", \"color\": \"gray\", \"italic\": false}"
+          ]
+        }
+      }
+    },
+    {
+      "seller": "Demo_20",
+      "price": 12500,
+      "stack": {
+        "id": "minecraft:totem_of_undying",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_21",
+      "price": 16000,
+      "stack": {
+        "id": "minecraft:glistering_melon_slice",
+        "count": 32
+      }
+    },
+    {
+      "seller": "Demo_22",
+      "price": 120000,
+      "stack": {
+        "id": "minecraft:netherite_shovel",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_23",
+      "price": 190000,
+      "stack": {
+        "id": "minecraft:netherite_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_24",
+      "price": 7300,
+      "stack": {
+        "id": "minecraft:ender_pearl",
+        "count": 16
+      }
+    },
+    {
+      "seller": "Demo_25",
+      "price": 14000,
+      "stack": {
+        "id": "minecraft:enchanted_golden_apple",
+        "count": 2
+      }
+    },
+    {
+      "seller": "Demo_26",
+      "price": 5000,
+      "stack": {
+        "id": "minecraft:black_banner",
+        "count": 1
+      }
+    },
+    {
+      "seller": "Demo_27",
+      "price": 95000,
+      "stack": {
+        "id": "minecraft:pig_spawn_egg",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\": \"Pet DEMO\", \"color\": \"gold\", \"italic\": false}"
+        }
+      }
+    },
+    {
+      "seller": "Demo_28",
+      "price": 23000,
+      "stack": {
+        "id": "minecraft:brewing_stand",
+        "count": 1
+      }
+    },
+    {
+      "seller": "DemoGracz",
+      "price": 150000,
+      "stack": {
+        "id": "minecraft:netherite_sword",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\":\"Miecz Netherite\",\"color\":\"aqua\",\"italic\":false}",
+          "minecraft:enchantments": {
+            "levels": {
+              "minecraft:sharpness": 5,
+              "minecraft:unbreaking": 3,
+              "minecraft:mending": 1
+            }
+          },
+          "minecraft:lore": [
+            "{\"text\":\"Przykładowy przedmiot\",\"color\":\"gray\",\"italic\":false}"
+          ]
+        }
+      }
+    },
+    {
+      "seller": "DemoKoxy",
+      "price": 45000,
+      "stack": {
+        "id": "minecraft:enchanted_golden_apple",
+        "count": 16
+      }
+    },
+    {
+      "seller": "DemoTotem",
+      "price": 12500,
+      "stack": {
+        "id": "minecraft:totem_of_undying",
+        "count": 1
+      }
+    },
+    {
+      "seller": "DemoKlucz",
+      "price": 75000,
+      "stack": {
+        "id": "minecraft:tripwire_hook",
+        "count": 1,
+        "components": {
+          "minecraft:custom_name": "{\"text\":\"Klucz LEGENDARNY\",\"color\":\"gold\",\"italic\":false}"
+        }
+      }
+    }
+  ]
+}
